@@ -10,9 +10,9 @@
 <title>سياسة الخصوصية — خطوة</title>
 </head>
 <body><div class="wrap">
-<header><a href="index.html"><img src="icon.png" alt=""></a><div><h1>سياسة الخصوصية</h1><p class="tag">خطوة · آخر تحديث: 9 ديسمبر 2026</p></div></header>
+<header><a href="index.html"><img src="icon.png" alt=""></a><div><h1>سياسة الخصوصية</h1><p class="tag">خطوة · آخر تحديث: 17 ديسمبر 2026</p></div></header>
 <div class="card">
-<p><b>باختصار:</b> خطوة بيشتغل على موبايلك ومن غير إنترنت، وبياناتك بتفضل على جهازك. البيانات بتخرج من الموبايل في حالة واحدة بس: لو فعّلت <b>المزامنة بين أجهزتك</b> (من مزايا خطوة بلس). مفيش إعلانات، ولا تحليلات، ولا تتبّع.</p>
+<p><b>باختصار:</b> خطوة يقدر يشتغل على موبايلك بدون إنترنت. لو سجّلت دخول، بيحفظ نسخة من بياناتك في السحابة عشان تزامنها بين أجهزتك وتستخدم ميزة الرفقاء. مفيش إعلانات، ولا تحليلات، ولا تتبّع.</p>
 <h2>البيانات اللي على موبايلك</h2>
 <ul>
 <li>مهامك، وتقدّمك اليومي، واسمك (لو كتبته)، والشخصية اللي اخترتها، وإعداداتك — متخزنة على جهازك.</li>
@@ -20,10 +20,12 @@
 </ul>
 <h2>المزامنة بين أجهزتك (اختيارية)</h2>
 <ul>
-<li>لو سجّلت دخول بإيميلك عشان تزامن، بنحفظ <b>إيميلك</b>، و<b>مهامك وسجلّ أيامك وإعداداتك</b> على سيرفر في الاتحاد الأوروبي (Supabase، فرانكفورت)، عشان توصلها من أي جهاز.</li>
-<li>البيانات دي بتستخدم للمزامنة بس. مش بنبيعها، ولا بنشاركها، ولا بنستخدمها في إعلانات.</li>
+<li>لو سجّلت دخول بالبريد الإلكتروني أو Google أو Apple، بنحفظ <b>بريدك الإلكتروني واسمك لو كتبته</b>، و<b>مهامك وسجلّ أيامك وإعداداتك</b> على سيرفر في الاتحاد الأوروبي (Supabase، فرانكفورت)، عشان توصلها من أي جهاز. مزوّد تسجيل الدخول اللي تختاره بيعالج بيانات الدخول اللازمة لإتمام التسجيل.</li>
+<li>بنستخدم بيانات الحساب لتشغيل المزامنة والرفقاء. مش بنبيعها أو بنستخدمها في إعلانات.</li>
 <li>تقدر تمسح حسابك وكل بياناته من السيرفر في أي وقت: الإعدادات ← السحابة ← حسابك ← "حذف الحساب". البيانات اللي على موبايلك بتفضل.</li>
 </ul>
+<h2>الرفقاء (اختياري)</h2>
+<p>لما تبعت طلب رفقة، بيظهر اسمك للطرف التاني. بعد القبول، كل رفيق بيشوف اسم التاني وملخّص اليوم اللي اختار مشاركته فقط: نسبة الإنجاز، وعدد الصلوات، أو سلسلة الاستمرار. مهامك وملاحظاتك لا تظهر لرفقائك. ممكن تبعت تشجيع لرفيقك؛ وبيتحفظ الطلب والتشجيع على السيرفر لتشغيل الميزة.</p>
 <h2>Apple Health (اختياري)</h2>
 <p>لو فعّلته، التطبيق بيقرا تمارينك (المشي والجري والجيم) عشان يسجّل المهام المناسبة لوحده. بيقرا بس، ومش بيكتب حاجة في تطبيق الصحة. <b>بيانات الصحة عمرها ما بتخرج من موبايلك</b>، ولا بتتبعت لأي سيرفر، ولا بتدخل في المزامنة.</p>
 <h2>الاشتراك (خطوة بلس)</h2>
@@ -31,13 +33,13 @@
 <h2>الموقع</h2>
 <p>لو دوست على "موقعي"، التطبيق بياخد موقعك مرة واحدة عشان يحسب مواعيد الصلاة على الجهاز نفسه. الموقع مش بيتبعت ولا بيتسجل عند أي حد، وتقدر بدله تختار مدينتك من القايمة.</p>
 <h2>الإشعارات</h2>
-<p>التذكيرات بتتجدول على موبايلك (إشعارات محلية)، ومفيش أي سيرفر بيبعتها. تقدر تقفلها أو تغيّرها من الإعدادات في أي وقت.</p>
+<p>تذكيرات المهام والصلاة بتتجدول محليًا على موبايلك. لو سجّلت دخول وسمحت بالإشعارات، ممكن يوصلك تشجيع من رفيقك عبر Firebase Cloud Messaging. عشان ده يشتغل، التطبيق بيحفظ رمز إشعارات جهازك ولغة التطبيق مع حسابك في Supabase، وبيستخدم Firebase لإرسال التشجيع. تقدر توقف إشعارات التشجيع من الإعدادات.</p>
 <h2>الويدجت</h2>
 <p>ويدجت الشاشة الرئيسية بيقرا تقدّم يومك من نفس الجهاز بس.</p>
 <h2>النسخة الاحتياطية</h2>
 <p>لما تعمل نسخة احتياطية، التطبيق بيعمل ملف وإنت اللي بتختار تحفظه فين (Files أو Drive مثلًا). التطبيق نفسه مش بيرفعه لأي مكان.</p>
 <h2>طرف تالت</h2>
-<p>مفيش أدوات تحليلات أو إعلانات أو تتبّع جوه التطبيق. الجهات الوحيدة: Supabase (للمزامنة لو فعّلتها) وRevenueCat (للاشتراك)، والاتنين بيستخدموا البيانات لتشغيل الخدمة بس.</p>
+<p>مفيش أدوات تحليلات أو إعلانات أو تتبّع جوه التطبيق. مزوّدو الخدمة: Supabase للحساب والمزامنة والرفقاء، وFirebase Cloud Messaging لإشعارات التشجيع، وRevenueCat للتحقق من الاشتراك عند استخدام خطوة بلس. ممكن تسجّل الدخول باستخدام Google أو Apple. تُستخدم البيانات لتشغيل الميزات المطلوبة.</p>
 <h2>الأطفال</h2>
 <p>التطبيق مش موجّه لجمع بيانات من الأطفال، والمزامنة اختيارية ومحتاجة إيميل.</p>
 <h2>التواصل</h2>
@@ -45,18 +47,19 @@
 </div>
 <div class="card en" id="en">
 <h2>Privacy Policy (English)</h2>
-<p class="muted">Last updated: December 9, 2026</p>
-<p><b>In short:</b> Khutwa works on your device, offline, and your data stays there. Data leaves your phone only if you turn on <b>sync across your devices</b> (a Khutwa Plus feature). No ads, no analytics, no tracking.</p>
+<p class="muted">Last updated: December 17, 2026</p>
+<p><b>In short:</b> Khutwa can work offline on your device. If you sign in, it stores a cloud copy of your data for sync and partner features. No ads, analytics or tracking.</p>
 <ul>
 <li><b>On-device data:</b> your habits, daily progress, name (if you enter one), chosen character and settings are stored on your device. Deleting the app deletes them, unless they are synced to your account.</li>
-<li><b>Sync (optional):</b> if you sign in with your email to sync, we store your <b>email address</b> and your <b>habits, day history and settings</b> on a server in the EU (Supabase, Frankfurt) so you can reach them from any device. This data is used only for sync. It is not sold, shared or used for ads. You can delete your account and all its cloud data at any time from Settings → Cloud → your account → "Delete account". Data on your phone stays.</li>
+<li><b>Sync (optional):</b> if you sign in with email, Google or Apple, we store your <b>email address and name if entered</b>, plus your <b>habits, day history and settings</b> on a server in the EU (Supabase, Frankfurt) so you can reach them from any device. Your chosen sign-in provider processes the information needed for sign-in. We use account data for sync and partner features. We do not sell it or use it for ads. You can delete your account and all its cloud data at any time from Settings → Cloud → your account → "Delete account". Data on your phone stays.</li>
+<li><b>Partners (optional):</b> when you send a partner request, the recipient sees your name. Once accepted, both partners see each other's names and only the daily summary each chooses to share: completion percentage, prayer count or streak. Partners cannot see your habits or notes. Requests and cheers are stored on the server to run this feature.</li>
 <li><b>Apple Health (optional):</b> if you turn it on, the app reads your workouts (walking, running, strength) to check off matching habits. It only reads and never writes to Health. <b>Health data never leaves your device</b>, is never sent to any server and is not part of sync.</li>
 <li><b>Subscription (Khutwa Plus):</b> payment is handled by the App Store or Google Play; we never see your payment details. We use RevenueCat to check that your subscription is active; it receives an anonymous app user ID and your store purchase history only.</li>
 <li><b>Location:</b> if you tap "My location", the app reads your location once to calculate prayer times on the device. It is not sent or stored anywhere. You can pick a city instead.</li>
-<li><b>Notifications:</b> reminders are scheduled locally on your device; no server sends them.</li>
+<li><b>Notifications:</b> habit and prayer reminders are scheduled locally. If you sign in and allow notifications, a partner's cheer may arrive through Firebase Cloud Messaging. For this, the app stores your device's push token and app language with your account in Supabase and uses Firebase to deliver the cheer. You can turn off these notifications in settings.</li>
 <li><b>Widget:</b> the home screen widget reads today's progress from the same device.</li>
 <li><b>Backups:</b> a backup is a file you choose where to save. The app does not upload it.</li>
-<li><b>Third parties:</b> no analytics, advertising or tracking SDKs. The only processors are Supabase (sync, if you turn it on) and RevenueCat (subscriptions), both used only to run the service.</li>
+<li><b>Third parties:</b> no analytics, advertising or tracking SDKs. Service providers include Supabase (account, sync and partners), Firebase Cloud Messaging (partner cheers), and RevenueCat (subscription checks when using Khutwa Plus). You may sign in with Google or Apple. Data is used to operate the requested features.</li>
 <li><b>Children:</b> the app is not designed to collect data from children; sync is optional and needs an email.</li>
 <li><b>Contact, or to delete your data:</b> <a href="mailto:bdallhmds807@gmail.com">bdallhmds807@gmail.com</a></li>
 </ul>
